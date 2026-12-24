@@ -1,28 +1,28 @@
 <!doctype html>
-<html lang="ru" class="boot">
+<html lang="ru" class="boot orbit-home awaiting-gl">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Нуры AI — 3D-сайты, боты, ИИ-агенты и видео для бизнеса</title>
-  <meta name="description" content="Нуры AI: 3D-сайты, Telegram-боты, ИИ-агенты и видео для бизнеса под ключ. Бизнес онлайн, который работает за тебя." />
+  <title>Nury AI — 3D-сайты, Telegram-боты и видео · Ашхабад</title>
+  <meta name="description" content="Портфолио Нуры из Ашхабада. Интерактивные сайты, 3D-галереи, Telegram-боты, ИИ-агенты и видеомонтаж." />
   <meta name="theme-color" content="#050507" />
-  <meta property="og:title" content="Нуры AI — бизнес онлайн, который работает за тебя" />
+  <meta property="og:title" content="Nury AI — избранные проекты из Ашхабада" />
   <meta property="og:description" content="3D-сайты, Telegram-боты, ИИ-агенты и видео для бизнеса — под ключ." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="og.jpg" />
+  <meta property="og:image" content="https://nuryai.github.io/кейсы/нуры-ai/og.jpg?v=orbit1" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="ru_RU" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="og.jpg" />
+  <meta name="twitter:image" content="https://nuryai.github.io/кейсы/нуры-ai/og.jpg?v=orbit1" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%237C5CFF'/%3E%3Cstop offset='1' stop-color='%2300D4FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23050507'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='url(%23g)' stroke-width='5'/%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Manrope:wght@600;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <script type="module" crossorigin src="./assets/index-6maOwXR6.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-ChMHeR2e.css">
+  <link rel="preload" href="fonts/Manrope-lat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Manrope-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-D6sKiFX9.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cw0BKLHT.css">
 </head>
 <body>
+  <div class="still" aria-hidden="true"></div>
   <canvas id="gl" aria-hidden="true"></canvas>
   <div class="grain" aria-hidden="true"></div>
 
@@ -33,7 +33,7 @@
   </div>
 
   <header class="top">
-    <a class="logo" href="#" aria-label="Нуры AI — наверх"><i></i><span>Нуры&nbsp;AI<small>3D · боты · видео</small></span></a>
+    <a class="logo" href="#" aria-label="Нуры AI — наверх"><svg viewBox="0 0 42 36" width="42" height="36" fill="none" aria-hidden="true"><circle cx="21" cy="18" r="13" stroke="currentColor" stroke-width="2"/><ellipse cx="21" cy="18" rx="21" ry="5.6" transform="rotate(-32 21 18)" stroke="currentColor" stroke-width="1.7"/><circle cx="35" cy="6" r="2.8" fill="#9de8ff"/></svg><span>Nury AI</span></a>
     <nav class="menu" aria-label="Меню"><span class="m-pill" aria-hidden="true"></span>
       <button type="button" data-go="products">Продукты</button><button type="button" data-go="prices">Цены</button><button type="button" data-go="works">Работы</button><button type="button" data-go="contact">Контакт</button>
     </nav>
@@ -61,7 +61,6 @@
   <div class="guide" aria-hidden="true"></div>
   <div class="thanks" aria-live="polite"></div>
   <div class="hello" aria-hidden="true">Ассалам алейкум! 👋<small>Я Нуры. Полетели?</small></div>
-  <div class="snd-toast" role="dialog" aria-label="Звук космоса"><span>Включить звук космоса?</span><button type="button" data-yes>Да ▶</button><button type="button" data-no>Нет</button></div>
 
   <nav class="progress" aria-hidden="true">
     <span class="pr-line"><i id="pr-fill"></i></span>
@@ -72,15 +71,20 @@
     <div class="overlay">
 
       <section class="scene-text s0" data-scene="0">
-        <span class="label">00 / HERO</span>
-        <h1 class="split">Бизнес онлайн, который работает за <em class="grad">тебя</em></h1>
-        <p class="lead fade">3D-сайты, Telegram-боты, ИИ-агенты и видео для бизнеса — под ключ. Клиенты находят вас сами, а заявки приходят, пока вы заняты делом.</p>
+        <span class="label"><i></i><span>Портфолио · Ашхабад</span></span>
+        <h1 class="split">Nury <em>AI</em></h1>
+        <p class="lead fade">Создаю 3D-сайты, разрабатываю Telegram-ботов и монтирую видео.</p>
+        <div class="orbit-actions fade">
+          <a class="orbit-work" href="#works"><span>Смотреть работы</span><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          <a class="orbit-contact" href="https://t.me/reix1" target="_blank" rel="noopener"><span>Обсудить проект</span> ↗</a>
+        </div>
+        <button type="button" class="orbit-next fade"><svg width="18" height="24" viewBox="0 0 18 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 2v19m-6-6 6 6 6-6"/></svg><span>Листайте вниз</span></button>
       </section>
 
       <section class="scene-text s1" data-scene="1">
         <span class="label">01 / ЯДРО</span>
-        <h2 class="split">Не просто сайт. Цифровой мозг вашего <em class="grad">бизнеса.</em></h2>
-        <p class="lead fade">Сайт привлекает, бот отвечает, ИИ-агент продаёт, видео приводит людей. Всё связано в одну систему и работает без выходных.</p>
+        <h2 class="split">От первого кадра <em class="grad">до заявки.</em></h2>
+        <p class="lead fade">Видео знакомит с продуктом. На сайте клиент изучает детали, а в Telegram выбирает время и оставляет заявку.</p>
       </section>
 
       <section class="scene-text s2" data-scene="2">
@@ -111,9 +115,9 @@
           <div class="ex-pane" data-pane="0">
             <h3>3D-сайты · наши работы</h3>
             <div class="ex-sites">
-              <div class="ex-site"><img src="media/toy-pc.webp" alt="Сайт «Ak Çadyr» — шатры для тоя" loading="lazy" width="1440" height="900"><b>«Ak Çadyr» — шатры для тоя</b><small>3D-двор Ашхабада, осмотр изнутри, цена по гостям</small><a class="ex-go" data-case="../той/" target="_blank" rel="noopener">Открыть ↗</a></div>
-              <div class="ex-site"><img src="media/dem-pc.webp" alt="Сайт кофейни «Dem»" loading="lazy" width="1440" height="900"><b>Кофейня «Dem»</b><small>латте-арт с именем, карта зала, бронь</small><a class="ex-go" data-case="../кофейня-dem/" target="_blank" rel="noopener">Открыть ↗</a></div>
-              <div class="ex-site"><img src="media/bahar-pc.webp" alt="Сайт журналиста Бахар" loading="lazy" width="1440" height="900"><b>Сайт журналиста Бахар</b><small>3D-звезда, хроника, 3 языка</small><a class="ex-go" data-case="../../#works" target="_blank" rel="noopener">Открыть ↗</a></div>
+              <div class="ex-site"><img src="media/toy-pc.webp" alt="Сайт «Ak Çadyr» — шатры для тоя" loading="lazy" width="1440" height="900"><b>«Ak Çadyr» — шатры для тоя</b><small>3D-двор Ашхабада, осмотр изнутри, цена по гостям</small><a class="ex-go" href="https://nuryai.github.io/кейсы/той/" target="_blank" rel="noopener">Открыть ↗</a></div>
+              <div class="ex-site"><img src="media/dem-pc.webp" alt="Сайт кофейни «Dem»" loading="lazy" width="1440" height="900"><b>Кофейня «Dem»</b><small>латте-арт с именем, карта зала, бронь</small><a class="ex-go" href="https://nuryai.github.io/кейсы/кофейня-dem/" target="_blank" rel="noopener">Открыть ↗</a></div>
+              <div class="ex-site"><img src="media/bahar-pc.webp" alt="Сайт журналиста Бахар" loading="lazy" width="1440" height="900"><b>Сайт журналиста Бахар</b><small>3D-звезда, хроника, 3 языка</small><a class="ex-go" href="https://nuryai.github.io/bahar-hojamuhammedowa/" target="_blank" rel="noopener">Открыть ↗</a></div>
             </div>
             <p class="ex-note">И этот сайт тоже — 20 000 частиц, которые можно потрогать.</p>
           </div>
@@ -124,14 +128,13 @@
               <div class="chat-h"><i></i><div><b>Nury Demo Bot</b><small>бот · онлайн</small></div></div>
               <div class="chat-b"></div>
             </div>
-            <p class="ex-note">Настоящий бот: кафе, салон, курсы · русский и туркменский · каждая заявка сразу владельцу · 47 автотестов.</p>
+            <p class="ex-note">Демонстрация. Заявки остаются на этой странице.</p>
           </div>
 
           <div class="ex-pane" data-pane="2">
             <h3>Видео и Reels · наши ролики</h3>
             <div class="ex-vids">
               <figure class="v916"><video muted loop playsinline preload="none" poster="media/poster-reel-rain.jpg" src="media/reel-rain.mp4"></video><figcaption>Ашхабад после дождя<small>атмосфера для кафе и города</small></figcaption></figure>
-              <figure class="v916"><video muted loop playsinline preload="none" poster="media/poster-reel-perfume.jpg" src="media/reel-perfume.mp4"></video><figcaption>Реклама товара<small>товар крупно, цена — в директ</small></figcaption></figure>
               <figure class="v169"><video muted loop playsinline preload="none" poster="media/poster-ahalteke-ru.jpg" src="media/t-ahalteke.mp4"></video><figcaption>Ахалтекинцы — 2D-мультик</figcaption></figure>
               <figure class="v169"><video muted loop playsinline preload="none" poster="media/poster-korea.jpg" src="media/t-korea.mp4"></video><figcaption>История Кореи — видео-доклад</figcaption></figure>
             </div>
@@ -145,7 +148,7 @@
         <div class="nums">
           <div class="num fade"><b><span data-count="4">4</span></b><small>услуги под ключ</small></div>
           <div class="num fade"><b><span data-count="24">24</span>/7</b><small>бот на связи с клиентами</small></div>
-          <div class="num fade"><b><i>от</i> <span data-count="48">48</span> ч</b><small>до запуска первого продукта</small></div>
+          <div class="num fade"><b><span data-count="3">3</span></b><small>языка в портфолио</small></div>
         </div>
         <div class="feed fade" aria-label="Пример потока заявок"><span class="f-h"><i></i><b>Живой поток заявок</b><em>пример</em></span><ul></ul></div>
         <div class="chart fade" aria-hidden="true"><span class="f-h"><b>Заявки за месяц</b><em>пример</em></span>
@@ -156,7 +159,7 @@
 
       <section class="scene-text s4" data-scene="4">
         <span class="label">04 / ПОД КАПОТОМ</span>
-        <h2 class="split h-sm">Пара строк кода — и ваш бизнес в <em class="grad">сети.</em></h2>
+        <h2 class="split h-sm">Как работает <em class="grad">бронь.</em></h2>
         <div class="s4-row">        <div class="term fade" role="img" aria-label="Терминал: запуск бизнеса онлайн">
             <div class="term-bar"><i></i><i></i><i></i><span>nury-ai — zsh</span></div>
             <pre id="term-code"></pre>
@@ -179,7 +182,7 @@
 
       <section class="scene-text s5" data-scene="5">
         <span class="label">05 / START</span>
-        <h2 class="split">Запусти свой бизнес онлайн под <em class="grad">ключ</em></h2>
+        <h2 class="split">Расскажите о своём <em class="grad">проекте.</em></h2>
         <p class="constel fade" hidden></p>
         <a class="btn fade" data-magnetic href="https://t.me/reix1" target="_blank" rel="noopener"><span>Написать в Telegram</span> ↗</a>
       </section>
